@@ -4,7 +4,7 @@ See my [Google Scholar profile](https://scholar.google.com/citations?user=mM_oO1
 
 ## 2027
 
-- [Consensus AMR: Estimating Central Semantic Graphs via Fréchet Means in Graph Space](#) by Edouard Chappon, Adrien Guille, Jairo Cugliari. *20th Conference of the European Chapter of the Association for Computational Linguistics (EACL)*, Athens (Greece), 2026
+- [Consensus AMR: Estimating Central Semantic Graphs via Fréchet Means in Graph Space](#) by Edouard Chappon, Adrien Guille, Jairo Cugliari. *20th Conference of the European Chapter of the Association for Computational Linguistics (EACL)*, Athens (Greece), 2027
 
 ## 2026
 
