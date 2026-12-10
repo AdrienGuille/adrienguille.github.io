@@ -6,6 +6,7 @@ See my [Google Scholar profile](https://scholar.google.com/citations?user=mM_oO1
 
 - [Consensus AMR: Estimating Central Semantic Graphs via Fréchet Means in Graph Space](#) by Edouard Chappon, Adrien Guille, Jairo Cugliari. *20th Conference of the European Chapter of the Association for Computational Linguistics (EACL)*, Athens (Greece), 2027<br>**CORE A**
 - [Probing Large Language Models for World Maps: A Reproducibility Study from a Geographic Information Retrieval Perspective](#) by Adrien Guille, Thomas Hitchon and Rémy Decoupes. *49th European Conference on Information Retrieval (ECIR)*, Southampthon (UK), 2027<br>**CORE A**
+- [Releasing a French Oncology Language Model Trained on Real Clinical Notes: Resource and Privacy Audit](#) by Quentin Filori, Antoine Boutet, Lucas Magnana, Hugo Crochet, Thomas Checchin and Adrien Guille. *49th European Conference on Information Retrieval (ECIR)*, Southampthon (UK), 2027<br>**CORE A**
 
 ## 2026
 
