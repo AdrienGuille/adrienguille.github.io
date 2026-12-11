@@ -2,6 +2,7 @@
 
 ## Mandat national
 - [Membre élu au Conseil National des Universités (CNU)](#) : 2023-2027 (Collège B Section 27)
+  - 2027 : rapporteur pour la campagne CRCT   
   - 2025 : rapporteur pour la campagne qualification MCF   
   - 2024 : rapporteur pour la campagne RIPEC C3
 
